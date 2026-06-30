@@ -61,7 +61,7 @@ namespace Navigator_UI
             if (!File.Exists(filePath))
             {
                 File.WriteAllText(filePath, JsonSerializer.Serialize(new List<RouteDetails>()));
-                return new List<RouteDetails>();
+                
             }
 
             return JsonSerializer.Deserialize<List<RouteDetails>>(File.ReadAllText(filePath));

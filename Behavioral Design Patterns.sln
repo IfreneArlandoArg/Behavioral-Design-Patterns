@@ -11,6 +11,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "State", "State", "{DEE665FA
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Template Method", "Template Method", "{D4F3A23A-82BA-42E3-B52F-030D0F4E1739}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "State ConsoleApp", "State ConsoleApp\State ConsoleApp.csproj", "{D627F546-6BED-4958-A7CB-D43D79ED64DD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,12 +23,17 @@ Global
 		{1073F5E3-3702-4897-9338-23657379C296}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1073F5E3-3702-4897-9338-23657379C296}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1073F5E3-3702-4897-9338-23657379C296}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D627F546-6BED-4958-A7CB-D43D79ED64DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D627F546-6BED-4958-A7CB-D43D79ED64DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D627F546-6BED-4958-A7CB-D43D79ED64DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D627F546-6BED-4958-A7CB-D43D79ED64DD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{1073F5E3-3702-4897-9338-23657379C296} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{D627F546-6BED-4958-A7CB-D43D79ED64DD} = {DEE665FA-098E-4658-8CFB-6B05201B1CDC}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {45C5232E-D551-4D62-A927-23F14436A817}
