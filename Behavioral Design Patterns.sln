@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36518.9 d17.14
+VisualStudioVersion = 17.14.36518.9
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Navigator", "Navigator UI\Navigator.csproj", "{1073F5E3-3702-4897-9338-23657379C296}"
 EndProject
@@ -12,6 +12,10 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Template Method", "Template Method", "{D4F3A23A-82BA-42E3-B52F-030D0F4E1739}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "State ConsoleApp", "State ConsoleApp\State ConsoleApp.csproj", "{D627F546-6BED-4958-A7CB-D43D79ED64DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "State_Pract", "State_Pract\State_Pract.csproj", "{842E618E-AD60-4376-9EFE-E27641D5DBD5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "State_Pract_1", "State_Pract_1\State_Pract_1.csproj", "{C94D025A-47A3-417D-8C26-3DD341DCC8AC}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -27,6 +31,14 @@ Global
 		{D627F546-6BED-4958-A7CB-D43D79ED64DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D627F546-6BED-4958-A7CB-D43D79ED64DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D627F546-6BED-4958-A7CB-D43D79ED64DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{842E618E-AD60-4376-9EFE-E27641D5DBD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{842E618E-AD60-4376-9EFE-E27641D5DBD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{842E618E-AD60-4376-9EFE-E27641D5DBD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{842E618E-AD60-4376-9EFE-E27641D5DBD5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C94D025A-47A3-417D-8C26-3DD341DCC8AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C94D025A-47A3-417D-8C26-3DD341DCC8AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C94D025A-47A3-417D-8C26-3DD341DCC8AC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C94D025A-47A3-417D-8C26-3DD341DCC8AC}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -34,6 +46,8 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{1073F5E3-3702-4897-9338-23657379C296} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{D627F546-6BED-4958-A7CB-D43D79ED64DD} = {DEE665FA-098E-4658-8CFB-6B05201B1CDC}
+		{842E618E-AD60-4376-9EFE-E27641D5DBD5} = {DEE665FA-098E-4658-8CFB-6B05201B1CDC}
+		{C94D025A-47A3-417D-8C26-3DD341DCC8AC} = {DEE665FA-098E-4658-8CFB-6B05201B1CDC}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {45C5232E-D551-4D62-A927-23F14436A817}
